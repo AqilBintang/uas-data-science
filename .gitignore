@@ -1,0 +1,42 @@
+# Dataset mentah (ukuran besar, tidak perlu di-push)
+UAS_DS_BENGKOD.csv
+
+# Notebook Jupyter (opsional, push jika ingin dokumentasi lengkap)
+# UAS.ipynb
+
+# File soal
+SOAL_UAS_BENGKOD 2026-2027.docx.pdf
+soal_text.txt
+nb_cells.txt
+deploy_cells.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
